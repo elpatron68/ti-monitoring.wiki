@@ -45,23 +45,30 @@ Ntfy eignet sich aus verschiedenen Gründen sehr gut für ti-stats.net Benachric
 1. Öffne [https://ntfy.sh/signup](https://ntfy.sh/signup) und erstelle ein kostenloses Ntfy Konto.
 2. Logge dich bei [Ntfy]([https://ntfy.sh/) ein und klicke rechts in der Navigationsleiste auf *Thema abonnieren*. Das Thema muss einen Namen bekommen, der weltweit eindeutig ist, klicke daher am einfachsten auf *Namen erzeugen*, um einen zufälligen Text zu erzeugen. Den Anzeige-Namen des Themas kannst du später mit dem Drei-Punkte-Menü am Thema noch ändern.
 3. Nach dem Erstellen des Themas langest du im noch leeren Nachrichtenverlauf des Themas. Kopiere dort den Themen-Namen aus dem curl Beispiel in die Zwischenablage:
-<img width="437" height="394" alt="image" src="https://github.com/user-attachments/assets/e38c13af-7bd5-4dcb-a800-0982fdc7ebe3" />
 
+    <img width="437" height="394" alt="image" src="https://github.com/user-attachments/assets/e38c13af-7bd5-4dcb-a800-0982fdc7ebe3" />
 4. Lege auf ti-stats.net ein neues Profil an:
-  4.1. Der Profil-Name wird auch als Anrede in den Benachrichtigungen verwendet.
-  4.2. Wähle die *Configuration Items* aus, die für dich von Interesse sind.
-  4.3. Wähle mit dem Dropdown *Apprise Service auswählen* den Ntfy Dienst aus
-  4.4. Ändere den Vorgabetext `ntfy://TOPIC@NTFY_SERVER` zu `ntfy://<Name deines Themas>` (ersetze `<Name deines Themas>` durch den Namen, den du in Schritt 3 kopiert hast)
-  4.5. Klicke auf den Knopf *Zur Liste hinzufügen*.
+
+4.1. Der Profil-Name wird auch als Anrede in den Benachrichtigungen verwendet.
+
+4.2. Wähle die *Configuration Items* aus, die für dich von Interesse sind.
+
+4.3. Wähle mit dem Dropdown *Apprise Service auswählen* den Ntfy Dienst aus
+
+4.4. Ändere den Vorgabetext `ntfy://TOPIC@NTFY_SERVER` zu `ntfy://<Name deines Themas>` (ersetze `<Name deines Themas>` durch den Namen, den du in Schritt 3 kopiert hast)
+
+4.5. Klicke auf den Knopf *Zur Liste hinzufügen*.
 
 <img width="925" height="1066" alt="image" src="https://github.com/user-attachments/assets/f52eb9d2-9d81-4e42-8f78-63751f711916" />
 
 Fertig! Du hast dein erstes ti-stats.net Benachrichtigungsprofil angelegt! 🎉 
 
 Wenn du deine Ntfy-URL direkt ausprobieren möchtest: Kopiere sie in die Apprise Testfunktion und klicke auf *Benachrichtigung testen*:
+
 <img width="961" height="264" alt="image" src="https://github.com/user-attachments/assets/3984dce6-4f23-4f02-a5ea-e5b374e88ff2" />
 
 Dein Ntfy-Fenster im Webbrowser sollte die Banchrichtigung direkt anzeigen:
+
 <img width="551" height="172" alt="image" src="https://github.com/user-attachments/assets/17728492-1c42-4fe1-a90a-21d5144aaf05" />
 
 **Pro-Tipp**: Wenn du auch auf deinem Smartphone benachrichtigt werden möchtest, installiere einfach die Ntfy App aus Apples App-Store oder Googles Play Store. Die Links zur App findest du auch auf der Ntfy [Homepage](https://ntfy.sh).
