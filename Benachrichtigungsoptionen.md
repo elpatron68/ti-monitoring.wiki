@@ -46,6 +46,7 @@ Ntfy eignet sich aus verschiedenen Gründen sehr gut für ti-stats.net Benachric
 2. Logge dich bei [Ntfy]([https://ntfy.sh/) ein und klicke rechts in der Navigationsleiste auf *Thema abonnieren*. Das Thema muss einen Namen bekommen, der weltweit eindeutig ist, klicke daher am einfachsten auf *Namen erzeugen*, um einen zufälligen Text zu erzeugen. Den Anzeige-Namen des Themas kannst du später mit dem Drei-Punkte-Menü am Thema noch ändern.
 3. Nach dem Erstellen des Themas langest du im noch leeren Nachrichtenverlauf des Themas. Kopiere dort den Themen-Namen aus dem curl Beispiel in die Zwischenablage:
 <img width="437" height="394" alt="image" src="https://github.com/user-attachments/assets/e38c13af-7bd5-4dcb-a800-0982fdc7ebe3" />
+
 4. Lege auf ti-stats.net ein neues Profil an:
   4.1. Der Profil-Name wird auch als Anrede in den Benachrichtigungen verwendet.
   4.2. Wähle die *Configuration Items* aus, die für dich von Interesse sind.
