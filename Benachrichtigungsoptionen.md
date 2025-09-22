@@ -13,7 +13,7 @@ Voraussetzung für das Einrichten deiner individuellen Benachrichtigungen ist da
 
 Das Anlegen eines Accounts wurde so niedrigschwellig wie möglich mittels eines *One-Time-Passworts* ("OTP") umgesetzt.
 
-One-Time-Passwörter können - wie der Name schon vermuten lässt - nur einmalig verwendet werden: Du trägst deine E-Mail Adresse ein, ti-stats.net sendet einen 6-stelligen Zugangscode an deine E-Mail Adresse, den du dann auf der Login-Seite bestätigst. Der Code ist kein Passwort, mit dem du dich später erneut einloggen kannst. Das Login gilt nur für den Webbrowser, mit der du dich eingeloggt hast und nur so lange, bis du dich wieder ausloggst oder die Sitzungs-Gültigkeit abgelaufen ist.
+One-Time-Passwörter können - wie der Name schon vermuten lässt - nur einmalig verwendet werden: Du trägst deine E-Mail Adresse ein, ti-stats.net sendet einen 6-stelligen Zugangscode an deine E-Mail Adresse, den du dann auf der Login-Seite bestätigst. Der Code ist *kein Passwort mit dem du dich später erneut einloggen kannst* - das Login gilt nur für den Webbrowser, mit der du dich eingeloggt hast und nur so lange, bis du dich wieder ausloggst oder die Sitzungs-Gültigkeit abgelaufen ist. Das schließen des Browser-Fensters oder das Beenden der Browser-App sind kein Problem, dein Login bleibt dabei aktiv.
 
 Wenn du dich nach Ausloggen, Ablauf der Gültigkeit oder auf einem anderen Gerät (bzw. mit einem anderen Browser) anmelden möchtest, musst du dir für dieselbe E-Mail Adresse, die du ursprünglich verwendet hast, ein neues OTP ausstellen lassen. Anschließend hast du wieder Zugriff auf deine Benachrichtigungseinstellungen.
 
