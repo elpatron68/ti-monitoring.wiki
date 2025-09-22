@@ -27,7 +27,7 @@ Damit hast du die Möglichkeit, zielgenau Nachrichten über ausgewählte Dienste
 
 ### Profil erstellen
 
-**Vorbemerkung:** ti-stats unterstützt via Apprise über 100 Benachrichtigungswege, die hier nicht alle im Einzelnen beschrieben werden können. Wenn du einen bestimmten Dienst nutzen möchtest: Schau bitte ins [Apprise Wiki](https://github.com/caronc/apprise/wiki) und bau dir deine eigene Apprise URL. ti-stats unterstützt dich durch eine Auswahl mit beispielhaften URLs für die verschiedenen Dienste.
+**Vorbemerkung:** ti-stats.net unterstützt via Apprise über 100 Benachrichtigungswege, die hier nicht alle im Einzelnen beschrieben werden können. Wenn du einen bestimmten Dienst nutzen möchtest: Schau bitte ins [Apprise Wiki](https://github.com/caronc/apprise/wiki) und bau dir deine eigene Apprise URL. ti-stats.net hilft dir mit beispielhaften URLs für die verschiedenen Dienste.
 
 **Benachrichtigung mit *Ntfy* von A-Z**
 
